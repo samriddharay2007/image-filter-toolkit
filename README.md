@@ -121,10 +121,3 @@ image-filter-toolkit/
 - `np.where`, `np.stack`, `np.pad`, `np.rot90` and `mean(axis=...)` are very useful.
 - Loops in Python are slow compared to NumPy, which is why the blur filter takes the longest.
 
-## Coming next
-
-- [ ] Sharpen filter
-- [ ] Edge detection
-- [ ] Creative filters: pixelate, colour pop, vignette, pencil sketch, glitch
-- [ ] A faster blur without Python loops
-- [ ] A simple web app where you upload a photo and pick a filter
